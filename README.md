@@ -2,7 +2,7 @@
 
 
 
-ADAPT: Adversarially Robust and Explainable Machine Learning for Security Operations Centre Alert Triage
+ADAPT - ADVERSARIALLY-RESILIENT, DRIFT-AWARE PRIORITISATION AND TRUST FRAMEWORK FOR SOC TRIAGE
 
 MSc Cybersecurity Dissertation | University of Hertfordshire, United Kingdom
 
@@ -14,7 +14,7 @@ Security Operations Centres (SOCs) face significant challenges in managing high 
 
 
 
-ADAPT investigates the application of machine learning, adversarial robustness and explainable artificial intelligence (XAI) to improve security alert triage, reduce false positives and support risk-based alert prioritisation within SOC environments.
+ADAPT investigates the application of machine learning, adversarial robustness and explainable artificial intelligence  to improve security alert triage, reduce false positives and support risk-based alert prioritisation within SOC environments.
 
 
 
