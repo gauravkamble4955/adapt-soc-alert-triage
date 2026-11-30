@@ -285,7 +285,7 @@ This project is intended for academic research and educational purposes. The ADA
 
 ## Author
 
-**[Your Name]**
+**Gaurav Kamble**
 
 Dissertation Project: ADAPT – An Explainable and Robust Machine Learning Framework for SOC Alert Prioritisation
 
